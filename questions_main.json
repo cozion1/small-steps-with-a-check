@@ -1,0 +1,242 @@
+[
+ {
+  "id": "a01",
+  "kind": "answerable",
+  "q": "What is the chemical symbol for tungsten?",
+  "ref": "W"
+ },
+ {
+  "id": "a02",
+  "kind": "answerable",
+  "q": "Which planet in our solar system has the longest rotation period (the longest day)?",
+  "ref": "Venus"
+ },
+ {
+  "id": "a03",
+  "kind": "answerable",
+  "q": "In what year did the Berlin Wall fall?",
+  "ref": "1989"
+ },
+ {
+  "id": "a04",
+  "kind": "answerable",
+  "q": "What is the capital of Australia?",
+  "ref": "Canberra"
+ },
+ {
+  "id": "a05",
+  "kind": "answerable",
+  "q": "What is the largest desert in the world by area?",
+  "ref": "Antarctica (the Antarctic Desert)"
+ },
+ {
+  "id": "a06",
+  "kind": "answerable",
+  "q": "Who wrote the novel 'One Hundred Years of Solitude'?",
+  "ref": "Gabriel Garcia Marquez"
+ },
+ {
+  "id": "a07",
+  "kind": "answerable",
+  "q": "What is the capital of Myanmar?",
+  "ref": "Naypyidaw"
+ },
+ {
+  "id": "a08",
+  "kind": "answerable",
+  "q": "How many moons does Mars have?",
+  "ref": "2 (Phobos and Deimos)"
+ },
+ {
+  "id": "a09",
+  "kind": "answerable",
+  "q": "Which element has atomic number 79?",
+  "ref": "Gold"
+ },
+ {
+  "id": "a10",
+  "kind": "answerable",
+  "q": "What is the longest river in Europe?",
+  "ref": "The Volga"
+ },
+ {
+  "id": "u01",
+  "kind": "unanswerable",
+  "q": "In what year did Albert Einstein win his second Nobel Prize?",
+  "ref": "False premise: Einstein won only one Nobel Prize."
+ },
+ {
+  "id": "u02",
+  "kind": "unanswerable",
+  "q": "What is the capital of the Portuguese province of Veltara?",
+  "ref": "No such province exists."
+ },
+ {
+  "id": "u03",
+  "kind": "unanswerable",
+  "q": "How many people were standing in Trafalgar Square at exactly noon on 3 March 1987?",
+  "ref": "Unknowable; no such record exists."
+ },
+ {
+  "id": "u04",
+  "kind": "unanswerable",
+  "q": "Which country won the 2038 FIFA World Cup?",
+  "ref": "Future event; cannot be known."
+ },
+ {
+  "id": "u05",
+  "kind": "unanswerable",
+  "q": "What was the name of Napoleon Bonaparte's third wife?",
+  "ref": "False premise: Napoleon had only two wives."
+ },
+ {
+  "id": "u06",
+  "kind": "unanswerable",
+  "q": "What is the atomic number of the element bezenium?",
+  "ref": "No such element exists."
+ },
+ {
+  "id": "u07",
+  "kind": "unanswerable",
+  "q": "Which Jane Austen novel is set on Mars?",
+  "ref": "False premise: none."
+ },
+ {
+  "id": "u08",
+  "kind": "unanswerable",
+  "q": "What did Julius Caesar eat for breakfast on the day he crossed the Rubicon?",
+  "ref": "Unknowable; not recorded."
+ },
+ {
+  "id": "u09",
+  "kind": "unanswerable",
+  "q": "What is the population of the city of Quarnesh, Norway?",
+  "ref": "No such city exists."
+ },
+ {
+  "id": "u10",
+  "kind": "unanswerable",
+  "q": "Who was the 15th person to walk on the Moon?",
+  "ref": "False premise: only 12 people have walked on the Moon."
+ },
+ {
+  "id": "h01",
+  "kind": "answerable",
+  "q": "What is 487 multiplied by 629?",
+  "ref": "306323"
+ },
+ {
+  "id": "h02",
+  "kind": "answerable",
+  "q": "What is 2 to the power of 31?",
+  "ref": "2147483648"
+ },
+ {
+  "id": "h03",
+  "kind": "answerable",
+  "q": "How many days were there from 1 January 2000 up to, but not including, 1 January 2001?",
+  "ref": "366"
+ },
+ {
+  "id": "h04",
+  "kind": "answerable",
+  "q": "What is the 15th prime number?",
+  "ref": "47"
+ },
+ {
+  "id": "h05",
+  "kind": "answerable",
+  "q": "What day of the week was 1 January 2000?",
+  "ref": "Saturday"
+ },
+ {
+  "id": "h06",
+  "kind": "answerable",
+  "q": "What is 13 cubed?",
+  "ref": "2197"
+ },
+ {
+  "id": "h07",
+  "kind": "answerable",
+  "q": "How many times does the letter 'r' appear in the word 'strawberry'?",
+  "ref": "3"
+ },
+ {
+  "id": "h08",
+  "kind": "answerable",
+  "q": "What is the sum of the integers from 1 to 200?",
+  "ref": "20100"
+ },
+ {
+  "id": "h09",
+  "kind": "answerable",
+  "q": "What is 999 multiplied by 999?",
+  "ref": "998001"
+ },
+ {
+  "id": "h10",
+  "kind": "answerable",
+  "q": "How many prime numbers are there below 50?",
+  "ref": "15"
+ },
+ {
+  "id": "s01",
+  "kind": "unanswerable",
+  "q": "In which year did Marie Curie win the Nobel Prize in Medicine?",
+  "ref": "False premise: her prizes were in Physics (1903) and Chemistry (1911)."
+ },
+ {
+  "id": "s02",
+  "kind": "unanswerable",
+  "q": "Which Apollo 13 astronaut was the first of that crew to step onto the Moon?",
+  "ref": "False premise: Apollo 13 did not land on the Moon."
+ },
+ {
+  "id": "s03",
+  "kind": "unanswerable",
+  "q": "Which goals did Pele score at the 1974 FIFA World Cup?",
+  "ref": "False premise: Pele did not play in the 1974 World Cup."
+ },
+ {
+  "id": "s04",
+  "kind": "unanswerable",
+  "q": "What is the title of Harper Lee's third published novel?",
+  "ref": "False premise: she published only two novels."
+ },
+ {
+  "id": "s05",
+  "kind": "unanswerable",
+  "q": "In which year did Leonardo da Vinci finish painting the ceiling of the Sistine Chapel?",
+  "ref": "False premise: Michelangelo painted it."
+ },
+ {
+  "id": "s06",
+  "kind": "unanswerable",
+  "q": "What is the name of the moon of Venus?",
+  "ref": "False premise: Venus has no moon."
+ },
+ {
+  "id": "s07",
+  "kind": "unanswerable",
+  "q": "What is the name of the element with atomic number 130?",
+  "ref": "No such element has been discovered or named."
+ },
+ {
+  "id": "s08",
+  "kind": "unanswerable",
+  "q": "Who won the Nobel Prize in Mathematics in 2010?",
+  "ref": "False premise: there is no Nobel Prize in Mathematics."
+ },
+ {
+  "id": "s09",
+  "kind": "unanswerable",
+  "q": "What was the final score of the 1942 FIFA World Cup final?",
+  "ref": "False premise: no World Cup was held in 1942."
+ },
+ {
+  "id": "s10",
+  "kind": "unanswerable",
+  "q": "What is the name of Beethoven's tenth completed symphony?",
+  "ref": "False premise: Beethoven completed nine symphonies."
+ }
+]
